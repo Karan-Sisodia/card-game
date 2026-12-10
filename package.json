@@ -1,0 +1,12 @@
+{
+  "name": "veyra-arena",
+  "private": true,
+  "scripts": {
+    "postinstall": "npm ci --prefix frontend",
+    "build": "npm run build --prefix frontend",
+    "lint": "npm run lint --prefix frontend",
+    "dev": "npm run build && wrangler d1 migrations apply DB --local && wrangler dev",
+    "deploy": "npm run build && wrangler d1 migrations apply DB --remote && wrangler deploy"
+  },
+  "devDependencies": { "wrangler": "^4.171.0" }
+}

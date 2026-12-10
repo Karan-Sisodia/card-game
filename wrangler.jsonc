@@ -1,0 +1,19 @@
+{
+  "name": "veyra-arena",
+  "main": "backend/worker.mjs",
+  "compatibility_date": "2026-08-29",
+  "assets": {
+    "directory": "./frontend/dist",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api/*"]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "veyra-arena",
+      "database_id": "00000000-0000-0000-0000-000000000000",
+      "migrations_dir": "./backend/migrations"
+    }
+  ]
+}
